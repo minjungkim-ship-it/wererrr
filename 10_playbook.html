@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 · 플레이북</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@latest/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:transparent!important;}body{font-family:'Pretendard',-apple-system,sans-serif;-webkit-font-smoothing:antialiased;}
+:root{--red:#FF385C;--red-d:#D42B47;--dark:#1C1C1E;}
+.sec-banner{display:flex;align-items:center;gap:10px;background:var(--dark);padding:14px 22px;border-radius:14px 14px 0 0;}
+.lbl{font-size:18px;font-weight:900;color:var(--red);}
+.div{width:1px;height:17px;background:rgba(255,255,255,.2);margin:0 2px;}
+.ttl{font-size:15px;font-weight:700;color:#fff;}
+.banner{
+  background:#111;border-radius:0 0 16px 16px;
+  padding:36px 24px;text-align:center;
+  border:1px solid rgba(255,255,255,.06);border-top:none;
+}
+.banner p{font-size:16px;color:rgba(255,255,255,.75);line-height:1.8;margin-bottom:22px;}
+.banner p strong{color:var(--red);}
+.pb-btn{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--red);color:#fff;
+  font-size:15px;font-weight:700;
+  padding:13px 30px;border-radius:12px;
+  text-decoration:none;
+  transition:background .2s,transform .15s;
+}
+.pb-btn:hover{background:var(--red-d);transform:translateY(-2px);}
+.play{width:21px;height:21px;border-radius:50%;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:9px;}
+.caption{display:none;}
+
+@media(max-width:480px){.banner{padding:28px 18px;}.banner p{font-size:15px;}.pb-btn{width:100%;justify-content:center;}}
+@keyframes dot-pulse{0%,100%{opacity:1}50%{opacity:0.15}}.dot{width:9px;height:9px;border-radius:50%;background:var(--red);flex-shrink:0;animation:dot-pulse 1.8s ease-in-out infinite;}@media(prefers-color-scheme:dark){.sec-banner{border:1px solid rgba(255,255,255,.1);border-bottom:none;background:#111;}.banner{border-color:rgba(255,255,255,.08);box-shadow:0 0 0 1px rgba(255,255,255,.06);}}</style>
+</head><body>
+<div class="sec-banner"><span class="dot"></span><span class="lbl">Playbook</span><span class="div"></span><span class="ttl">에이블리 광고 플레이북</span></div>
+<!-- ★ DATA: 텍스트, cta_url -->
+<div class="banner">
+  <p><strong>에이블리 광고 플레이북</strong>에 오시면<br>더 많은 정보를 확인하실 수 있습니다.</p>
+  <a class="pb-btn" href="https://www.ablyads.com/#" target="_blank">
+    📖 플레이북 보러 가기 <span class="play">▶</span>
+  </a>
+</div>
+</body></html>
